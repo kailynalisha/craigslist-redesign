@@ -4,6 +4,8 @@ A responsive Craigslist redesign built from our high-fidelity Figma prototype (I
 
 **Live site:** https://kailynalisha.github.io/craigslist-redesign/
 
+**Case study:** https://kailynalisha.github.io/craigslist-redesign/case-study.html
+
 ## Running locally
 No dependencies, installs or build step are needed — it's plain HTML, CSS and JavaScript. You only need Python 3 (to serve the files) and a web browser.
 
